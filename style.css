@@ -17,3 +17,19 @@
 body {
     background-color: whitesmoke;
 }
+
+.title_MoreAboutCoffee{
+    color:  rgb(90, 47, 84);
+}
+
+.paragraph_MoreAboutCoffee{
+    color:rgb(174, 144, 174);
+    font-size: 25px;
+    text-align: left;
+}
+
+.coffee_gif{
+    display: block; /* Allows gif to fill container width */
+    width: 70%; /* Gif spans 70% of container */
+    margin-left: 0 /* Left aligns gif */
+}
