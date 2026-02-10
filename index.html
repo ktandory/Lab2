@@ -1,13 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My first web map</title>
-    <script src='https://api.mapbox.com/mapbox-gl-js/v3.18.1/mapbox-gl.js'></script>
-    <link href='https://api.mapbox.com/mapbox-gl-js/v3.18.1/mapbox-gl.css'
-rel='stylesheet' />
+    <title>Lab 2 Web Map</title>
+
+    <!-- Mapbox GL CSS script enabling map styles -->
+    <link rel='stylesheet' href='https://api.mapbox.com/mapbox-gl-js/v3.18.1/mapbox-gl.css'/>
+
+    <!-- Bootstrap CSS stylesheet link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+
+    <!-- Bootstrap icons CSS stylesheet link -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+
+    <!-- Custom CSS stylesheet for webpage display -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Mapbox GL JS script enabling map interactivity and customization-->
+    <script src='https://api.mapbox.com/mapbox-gl-js/v3.18.1/mapbox-gl.js'></script>
+
 </head>
 <body>
+
+    <!-- Navigation bar using Bootstrap -->
+    <nav class="navbar navbar-expand-lg bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand">Lab 2</a>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                    <!-- Links in navigation bar providing the "Home" and "More About Coffee" menu options -->
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="MoreAboutCoffee.html">More About Coffee</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav> 
+
+    <!-- Container for heading section using bootstrap to display the title, coffee cup icon, and subtitle -->
+    <div class="container-fluid text-center p-3 mb-2 bg-light">
+        <div class="row">
+            <h1 class="title">Coffee Near UofT
+            <i class="bi bi-cup-hot"></i></h1>
+            <p class ="subtitle">A map of independent cafes and Tim Hortons nearby the St. George campus!</p>
+        </div>
+     </div>
+
+     <!-- Map container displaying the interactive webmap via Mapbox-->
     <div id="my-map" class="map-container"></div>
     <script src="script.js"></script>
+    
 </body>
+</html>

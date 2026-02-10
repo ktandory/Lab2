@@ -1,6 +1,19 @@
 .map-container {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: 100%;
+    position: absolute; /* Positions map relative to nearest positioned ancestor (body text)*/
+    top: 180px;
+    bottom: 10px;
+    width: 100%; /* Map spans whole width of containing block */
+} 
+
+.title{
+    color: rgb(90, 47, 84);
+}
+
+.subtitle{
+    color:rgb(174, 144, 174);
+    font-size: 25px;
+}
+
+body {
+    background-color: whitesmoke;
 }
